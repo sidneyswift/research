@@ -147,3 +147,7 @@ Matt Pocock proposes a persistent local domain thread coordinating a factory of 
 ## Proactive discernment — 2026-11-08
 
 [[concepts/proactive-agent-discernment]]: heartbeat availability and scheduled follow-up are design triggers, not evidence of durable wakeups, deduplicated effects or completed user work. No retry, cancelation or overlap behavior is specified in the source. [[sources/rubriclabs--always-on-agents#wake]] [[sources/rubriclabs--always-on-agents#communication]]
+
+## Recovering a lost reply
+
+[[projects/autonomous-engineering/experiments]] models a completed write whose acknowledgement disappears. Resumption can faithfully repeat the request after its original receipt expires. Test the lifetime of that receipt against the full retry schedule. Compare the interrupted scheduler in [[sources/julius-marminge--code-is-cheap#scheduler]].

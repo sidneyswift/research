@@ -1,7 +1,7 @@
 ---
 domain: creators
 type: index
-last-reviewed: 2026-11-09
+last-reviewed: 2026-12-31
 ---
 
 # Creators
@@ -9,6 +9,8 @@ last-reviewed: 2026-11-09
 - [[creators/timo-schick]] — tool-learning/evaluation evidence.
 
 - [[creators/berkeley-function-calling]] — tool-learning/evaluation evidence.
+
+- [[creators/julius-marminge]] — T3 Code engineering and operator decisions.
 
 - [[creators/lauren-tan]] — pstack author; engineering judgment, parallelism, and verification.
 

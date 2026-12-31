@@ -121,3 +121,7 @@ These are source-grounded limitations and our counterarguments, not a documented
 ## Inkling 2 Small — 2026-11-06
 
 [[artifacts/projects/inkling-2-small]] records different input preprocessing, tool access, harnesses and trajectory budgets across reported evaluations. Correctness tolerances and a not-B300-tuned kernel baseline define a narrower claim than whole-training speed. These are evaluation-fidelity examples, not formal verification of the new model. [[sources/thinking-machines--inkling-2-small#kernel-baseline]] [[sources/thinking-machines--inkling-2-small#benchmark-contract]] [[sources/thinking-machines--inkling-2-support#harness-results]]
+
+## Testing the observer
+
+Tan describes injecting faults that must be caught. Marminge records the variable model response and keeps orchestration and persistence real. [[sources/poteto--parallel-engineering#checks]] [[sources/julius-marminge--code-is-cheap#replay]] In [[projects/autonomous-engineering/experiments]] a response-only observer cannot distinguish one queued job from two. An independent reader can.

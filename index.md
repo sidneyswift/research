@@ -19,6 +19,7 @@ For local or remote source reconstruction, see [remote-setup.md](remote-setup.md
 | [Concepts](#concepts) | Ideas & techniques (often from essays & papers) |
 | [Patterns](#patterns) | Recurring techniques across artifacts (the research output) |
 | [Analyses](#analyses) | Synthesis writeups |
+| [Internal research projects](#internal-research-projects) | Designs and experiments built from the research |
 | [Meta](#meta) | The wiki applied to itself (REFLECT ledger) |
 
 ---
@@ -123,6 +124,8 @@ Cloned repo snapshots and their citation pages. Repo files live at `sources/<cre
 | [[sources/SHL0MS--skill-diffs]] | repo | 2026-07-22 | `2ded6c0` (0★; dataset v0.5) |
 | [[sources/humanlayer--humanlayer]] | repo | 2026-10-23 | `2f66a45` (11,977★ at retrieval) |
 | [[sources/cursor--plugins-pstack]] | repo | 2026-10-24 | `9580c23` (pstack 0.15.32) |
+| [[sources/poteto--parallel-engineering]] | tweet | 2026-12-31 | 2026-12-29 post, image guide and hashes |
+| [[sources/julius-marminge--code-is-cheap]] | video | 2026-12-31 | Effect Days 2026, timestamped notes |
 | [[sources/poteto--tibo-engineering]] | article (long-form X post) | 2026-11-03 | published 2026-11-01; full post + four images |
 | [[sources/poteto--verification-over-adversarial-review]] | article (social-post screenshot) | 2026-11-03 | publication date/URL unknown; original image + transcription |
 | [[sources/mattpocock--domain-orchestrator-factory]] | article (social-post screenshot) | 2026-11-04 | proposed architecture; publication date/URL unknown |
@@ -203,6 +206,7 @@ The 8 `garrytan--*` essays form one **"AI Explainer" series** (#1–#8) — a lo
 | [[creators/forward-future]] | org | Matthew Berman's AI media brand; ships the **Loop Library** — a curated, submission-driven catalog of repeatable agent loops + an installable find/adapt/design skill. First catalog-of-prompts creator |
 | [[creators/shl0ms]] | individual | GitHub handle (real name undisclosed); ships **skill-diffs** ([[artifacts/projects/skill-diffs]]) — a commit-history mining pipeline + dataset + linter/eval tools for training a skill-curator model. First dataset-and-tooling-pipeline creator; lowest-traction source to date (0★) |
 | [[creators/humanlayer]] | org | Collaborative coding-agent platform and RPI workflow; human review, task continuity, and host execution |
+| [[creators/julius-marminge]] | individual | T3 Code maintenance and durable scheduling |
 | [[creators/lauren-tan]] | individual | pstack; engineering principles, orchestration, maintained verification; tibo.dog engineering report |
 
 ## Artifacts — Plugins
@@ -412,6 +416,8 @@ See [patterns/_index.md](patterns/_index.md) for the per-category breakdown.
 See [analyses/_index.md](analyses/_index.md) for synthesis coverage and review status.
 
 ## Internal research projects
+
+- [Autonomous engineering](projects/autonomous-engineering/README.md) · [[projects/autonomous-engineering/README]] — Lauren Tan and Julius Marminge on verification, operator attention and recovery. Includes a runnable retry example.
 
 - [[projects/designing-apis-for-agents/README]] — Designing APIs for Agents: research group and entry point for API naming, composition, business workflows, execution, and evaluation.
 

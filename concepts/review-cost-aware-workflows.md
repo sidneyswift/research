@@ -131,3 +131,7 @@ Its quick profile merges candidate/record verification; standard/deep retain sep
 ## Untangle-codebase — 2026-11-09
 
 [[artifacts/skills/untangle-codebase]] focuses review on hidden links, needless links, surplus and special cases, and uses one redesign to resolve several symptoms. The remaining risk is an unbounded style-review loop; tie proposed work to change scenarios and behavior evidence. Optional test cleanup is deliberately last. [[sources/caldoai--skills#inventory]] [[sources/caldoai--skills#tests]] [[sources/caldoai--skills#completion]]
+
+## What does the next review buy?
+
+Tan describes independent builds and reviews with a round limit. Marminge asks for a matched demonstration of the defect and its fix. [[sources/poteto--parallel-engineering#integration]] [[sources/julius-marminge--code-is-cheap#proof]] Compare another reviewer with a better reproduction under the same time budget. [[projects/autonomous-engineering/open-questions]]

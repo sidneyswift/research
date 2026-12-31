@@ -160,3 +160,7 @@ Portable adaptations, not extra claims about the proposed system:
 ## Proactive discernment — 2026-11-08
 
 [[concepts/proactive-agent-discernment]] qualifies the continuous-conversation model: single-threaded is the user interface, while slow workers proceed concurrently. Durable task/permission state is still needed underneath heartbeat and messaging tools; the article does not specify those recovery contracts. [[sources/rubriclabs--always-on-agents#continuity]] [[sources/rubriclabs--always-on-agents#dispatch]] [[sources/rubriclabs--always-on-agents#wake]]
+
+## When an agent forgets a handoff
+
+Marminge reports skipped verification and unattended PRs when an agent scheduled the work. A workflow engine then owned resumption. [[sources/julius-marminge--code-is-cheap#scheduler]] Tan describes a separate integration queue with one writer. [[sources/poteto--parallel-engineering#roles]] The two mechanisms govern different decisions, who acts next and which revision may land. [[projects/autonomous-engineering/architecture]] combines them in a proposed design.
