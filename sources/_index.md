@@ -1,7 +1,7 @@
 ---
 domain: sources
 type: index
-last-reviewed: 2026-11-09
+last-reviewed: 2026-12-31
 ---
 
 # Sources
@@ -84,6 +84,10 @@ External writing we cite. Always include retrieval date and a snapshot path (PDF
 - [[sources/anthropic--dynamic-workflows]] — **article** (X article + Claude Blog mirror), Thariq Shihipar (@trq212) + Sid Bidasaria (@sidbid), 2026-06-02. "A harness for every task: dynamic workflows in Claude Code" — model writes JS harness on the fly, 6 composable orchestration patterns, 3 named failure modes. 3,340 likes / 7,574 bookmarks. Grounds [[concepts/dynamic-workflows]].
 
 - [[sources/every--compound-engineering-gets-an-upgrade]] — **article**, Kieran Klaassen, 2026-05-29 (updated 2026-06-01). The 4-step → 8-step evolution; "AI is the stuff in the middle. Humans are the bread on either end."
+
+- [[sources/poteto--parallel-engineering]] — Lauren Tan on independent review and batched integration.
+
+- [[sources/julius-marminge--code-is-cheap]] — Julius Marminge on T3 Code maintenance at Effect Days 2026.
 
 - [[sources/poteto--tibo-engineering]] — Lauren Tan, 2026-11-01 long-form X engineering post; retrieved 2026-11-03 with full expanded text, parent, four images, and dated linked-game pages. Grounds [[artifacts/projects/tibo-dog]].
 

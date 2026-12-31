@@ -148,3 +148,7 @@ No shipped validator reads run metadata, both ledgers and report prose together,
 ## Untangle-codebase — 2026-11-09
 
 [[artifacts/skills/untangle-codebase]] explicitly requires preserved intended behavior and local typical changes, but stops on qualitative reviewer satisfaction with no supplied baseline, iteration budget or machine-enforced gate. Treat “nothing worth fixing” as a scoped judgment, not behavioral-equivalence proof. [[sources/caldoai--skills#completion]]
+
+## A counterexample for combined changes
+
+In [[projects/autonomous-engineering/experiments]] two individually passing edits enqueue a duplicate when combined. Record which candidate the check exercised and what downstream state it read. The design draws on [[sources/poteto--parallel-engineering#integration]] and [[sources/julius-marminge--code-is-cheap#replay]].

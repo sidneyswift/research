@@ -1,10 +1,12 @@
 ---
 domain: projects
 type: index
-last-reviewed: 2026-11-02
+last-reviewed: 2026-12-31
 ---
 
 # Internal research projects
+
+- [Autonomous engineering](autonomous-engineering/README.md) · [[projects/autonomous-engineering/README]] — Lauren Tan and Julius Marminge on verification, operator attention and recovery. Includes a runnable retry example.
 
 - [[projects/designing-apis-for-agents/README]] — ongoing research into business capability boundaries, agent-facing interfaces, discovery, permissions, and durable workflows.
 

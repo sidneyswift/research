@@ -34,6 +34,8 @@ Requires Git, Python 3, network access, and any credentials needed by private so
 
 ## Internal builds
 
+[Autonomous engineering](projects/autonomous-engineering/README.md) pairs two accounts of agent-led development with a small experiment. Can two changes pass separately and still queue a duplicate job together?
+
 See [[projects/_index]] for projects created from the research, starting with [[projects/conversation-learning/README]]. These design projects are separate from the external artifact counts below.
 
 ## Status
@@ -46,8 +48,8 @@ See [[projects/_index]] for projects created from the research, starting with [[
 | MCP servers cataloged | 0 paged | 2026-11-04 |
 | Concepts cataloged | 34 | 2026-11-09 |
 | Patterns extracted | 11 confirmed + 8 proposed with pages | 2026-11-04 |
-| Creators cataloged | 76 | 2026-11-09 |
-| Source citation pages | 113: 27 article, 48 docs-page, 5 other, 6 paper, 26 repo, 1 tweet | 2026-11-09 |
+| Creators cataloged | 77 | 2026-12-31 |
+| Source citation pages | 115 total (27 article, 48 docs-page, 5 other, 6 paper, 26 repo, 2 tweet, 1 video) | 2026-12-31 |
 
 Consolidated research includes [[artifacts/projects/shopify-api]], [[analyses/frontier-and-business-api-design]], [[projects/conversation-learning/README]] and the newer upstream studies through [[artifacts/projects/superplane]]. Analyses retain their existing draft/review status.
 

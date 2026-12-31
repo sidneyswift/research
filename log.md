@@ -864,3 +864,12 @@ Applied [[patterns/behavioral/evidence-gated-completion]] from T3's partial shel
 ## [2026-11-09] reflect | evidence-backed architecture cleanup
 
 - Added a scoped refactor builder route through existing context, completion and review concepts; [[meta/self-improvements]] records the rationale and adoption trigger. Existing schemas already own evidence checks, so no duplicated checklist or speculative refactor automation was added.
+
+## [2026-12-31] ingest | Autonomous engineering
+
+- [[projects/autonomous-engineering/README]] connects [[sources/poteto--parallel-engineering]] and [[sources/julius-marminge--code-is-cheap]] to integration, application replay and durable handoffs. The public evidence consists of original notes, image identifiers, timestamps and fingerprints. No publisher media or full transcript is bundled. Queue logs, incident rates and operator time remain unknown.
+- The SQLite replay reproduced the expected job counts for both individual changes, their combination and the expiry controls. Wiki doctor reported the same 55 pre-existing broken links and zero orphan pages. Ratchet: 84 additional wiki links, zero additional orphans, no new pattern pages.
+
+## [2026-12-31] reflect | Route builders to a counterexample
+
+- Linked the offline failure example from the builder guide. [[meta/self-improvements]] records how to judge whether it helps a new reader.

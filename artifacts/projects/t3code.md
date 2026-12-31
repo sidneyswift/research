@@ -29,6 +29,8 @@ last-reviewed: 2026-11-07
 - [[concepts/agent-control-plane]], [[concepts/durable-agent-execution]], [[concepts/review-cost-aware-workflows]] and [[concepts/artifact-centered-agent-context]] own broader concepts. This page owns T3-specific evidence and its portable ledger.
 - [[concepts/business-platform-api-design]] and [[concepts/agent-documentation-interfaces]] connect the original modular API/docs research to this implementation.
 
+- [[projects/autonomous-engineering/case-studies/julius]] covers [[creators/julius-marminge]]’s later account of maintaining T3 Code. The talk describes a prototype and does not change the findings at this pinned revision. [[sources/julius-marminge--code-is-cheap#scheduler]]
+
 ## Mechanism and themes
 
 ### 1. Put reusable capabilities behind services, then adapt each transport

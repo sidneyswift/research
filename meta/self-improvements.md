@@ -406,3 +406,9 @@ Compounding budget: a small schema guard addresses the observed truncation failu
 - **Applied:** a builder route to the change-affinity method, explicit behavior evidence and separately scoped comment/test pruning. Existing context/completion schemas already cover evidence ownership; no duplicate concept, checklist or validator added.
 - **Expected benefit:** future architecture studies can find a concrete diagnostic vocabulary and preserve the distinction between cleaner structure and verified behavior.
 - **Status:** applied to research navigation on 2026-11-09. No installed skill or codebase refactor. Adoption trigger: repeated real changes span unrelated files or force broad agent reading; evaluate representative before/after changes and retain a regression baseline before considering cleanup.
+
+## [2026-12-31] Let a builder try the failure
+
+- Grounding in [[patterns/behavioral/evidence-gated-completion]] and [[concepts/verification-model-fidelity]]. A navigation link can lead to an example whose expected failure is observable.
+- Applied to [the builder guide](../for-builders.md) on 2026-12-31. The route pairs two practitioner accounts with [[projects/autonomous-engineering/experiments]]. Readers can check that the rejected cases actually fail for the stated reason before adopting the rule.
+- Retain this as a worked example. Measure whether a new reader can identify the missing observation before extending the format to other studies.
